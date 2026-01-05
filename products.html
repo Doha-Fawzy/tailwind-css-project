@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wein - Products</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="grid grid-rows-[auto_1fr_auto] min-h-screen bg-slate-50 font-sans">
+
+    <nav class="bg-slate-900 text-white p-4 shadow-lg">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center text-2xl font-bold mb-4 md:mb-0">
+                <img src="https://cdn-icons-png.flaticon.com/512/3176/3176363.png" alt="Logo" class="h-8 mr-2">
+                Wein
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 font-medium items-center">
+                <a href="index.html" class="hover:text-teal-400 transition">Home</a>
+                <a href="products.html" class="text-teal-400">Products</a>
+                <a href="wishlist.html" class="hover:text-teal-400 transition">Wishlist</a>
+                <a href="cart.html" class="hover:text-teal-400 transition">Cart</a>
+                <a href="login.html" class="hover:text-teal-400 transition">Login</a>
+                <a href="signup.html" class="bg-teal-600 px-4 py-1 rounded hover:bg-teal-500 transition text-white">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto p-6">
+        
+        <div class="flex flex-wrap justify-center gap-3 mb-8">
+            <button class="px-5 py-2 rounded-full bg-slate-900 text-white shadow-md hover:bg-slate-700 transition" onclick="filterProducts('all')">All</button>
+            <button class="px-5 py-2 rounded-full bg-white text-slate-900 border border-slate-300 hover:bg-slate-900 hover:text-white transition" onclick="filterProducts('electronics')">Electronics</button>
+            <button class="px-5 py-2 rounded-full bg-white text-slate-900 border border-slate-300 hover:bg-slate-900 hover:text-white transition" onclick="filterProducts('fashion')">Fashion</button>
+            <button class="px-5 py-2 rounded-full bg-white text-slate-900 border border-slate-300 hover:bg-slate-900 hover:text-white transition" onclick="filterProducts('home')">Home</button>
+            <button class="px-5 py-2 rounded-full bg-white text-slate-900 border border-slate-300 hover:bg-slate-900 hover:text-white transition" onclick="filterProducts('children')">Children</button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+            
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="fashion">
+                <img src="/assets/cloth.webp" alt="T-shirt" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">T-shirt</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$99</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="fashion">
+                <img src="/assets/f2.jpg" alt="Woman dresses" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">Woman dresses</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$120</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="home">
+                <img src="/assets/s3.jpg" alt="Spoones" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">Spoones</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$15</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="home">
+                <img src="/assets/i8.jpg" alt="Fridge LG" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">Fridge LG</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$999</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="children">
+                <img src="/assets/i7.jpg" alt="Girly dress" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">5-years girly dress</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$100</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="children">
+                <img src="/assets/i6.webp" alt="New born" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">New born</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$85</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="children">
+                <img src="/assets/db.jpg" alt="Teddy bear" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">Stuffed teddy bear</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$50</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="home">
+                <img src="/assets/s4.jpg" alt="Thermal Mugs" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">Thermal Mugs</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$20</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="home">
+                <img src="/assets/i3.png" alt="E-Blender" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">E-Blender</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$450</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="electronics">
+                <img src="/assets/i9.webp" alt="Smartphone X" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">Smartphone X</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$999</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="electronics">
+                <img src="assets/laptop.jpg" alt="Laptop Pro" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">Laptop Pro</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$1299</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="electronics">
+                <img src="/assets/head.webp" alt="Wireless Headphones" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">Wireless Headphones</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$199</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+            <div class="product-card bg-white p-4 rounded-xl shadow-md hover:shadow-xl transition duration-300" data-category="electronics">
+                <img src="/assets/s2.webp" alt="Smart Watch" class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="font-bold text-lg mb-1">Smart Watch</h3>
+                <p class="text-teal-600 font-bold text-xl mb-3">$299</p>
+                <button class="w-full bg-teal-600 text-white py-2 rounded hover:bg-teal-500 transition mb-2">Add to Cart</button>
+                <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-400 transition">Add to Wishlist</button>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-white text-center p-6">
+        &copy; 2025 Wein Website. With love by Doha.
+    </footer>
+
+    <script>
+        function filterProducts(category) {
+            let cards = document.querySelectorAll('.product-card');
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
